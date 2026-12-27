@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Recuperer le projet
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
       - name: Installer .NET 8
         uses: actions/setup-dotnet@v4
         with:
